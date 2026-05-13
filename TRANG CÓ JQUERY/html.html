@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ngọc Tuấn Store</title>
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <!-- jQuery Script -->
+    <script src="JAVA.js"></script>
+    <link rel="stylesheet" href="css.css">
+</head>
+
+<body>
+
+    <!-- Banner -->
+    <div class="banner">
+        Ngọc Tuấn Store
+    </div>
+
+    <!-- Header -->
+    <div class="header">
+
+        <!-- Logo -->
+        <div class="logo">
+            Ngọc Tuấn Store
+        </div>
+
+        <!-- Search Bar and Cart -->
+        <div class="header-actions">
+            <div class="search-box">
+                <input type="text" placeholder="Nhập từ khóa tìm kiếm...">
+                <button>Tìm</button>
+            </div>
+            <div class="cart-box">
+                <button id="cart-btn">🛒 Giỏ hàng (<span id="cart-count">0</span>)</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation 2 cấp  -->
+    <nav>
+        <ul>
+            <li><a href="#">Trang chủ</a></li>
+            <li>
+                <a href="#">Sản phẩm ▾</a>
+                <ul class="submenu">
+                    <li><a href="#">Điện thoại di động</a></li>
+                    <li><a href="#">Laptop - Máy tính</a></li>
+                    <li><a href="#">Phụ kiện & Tai nghe</a></li>
+                </ul>
+            </li>
+            <li><a href="#">Dịch vụ</a></li>
+            <li><a href="#">Tin tức</a></li>
+            <li><a href="#">Liên hệ</a></li>
+        </ul>
+    </nav>
+
+    <!-- màn lớn  -->
+    <div class="slideshow">
+
+        <div class="slide">
+            <img
+                src="https://cdn-media.sforum.vn/storage/app/media/maithuong/dien-thoai-samsung-co-suc-anh-huong-1.jpg">
+        </div>
+
+        <div class="slide">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2sghyj3s23pTzbKsGngL9cu91vz8oOyPtsw&s">
+        </div>
+
+        <div class="slide">
+            <img src="https://vuaphukien.com.vn/wp-content/uploads/2019/09/Vua-Phu-Kien-dien-thoai-Thai-Ha-Ha-Noi.jpg">
+        </div>
+
+    </div>
+
+    <!-- Main Content: Shop Layout -->
+    <div class="container layout-shop">
+
+        <!-- Sidebar Filter -->
+        <aside class="sidebar">
+            <h3>Lọc Sản Phẩm</h3>
+
+            <div class="filter-group">
+                <h4>Theo Hãng</h4>
+                <label><input type="checkbox" class="brand-filter" value="Apple"> Apple</label><br>
+                <label><input type="checkbox" class="brand-filter" value="Samsung"> Samsung</label><br>
+                <label><input type="checkbox" class="brand-filter" value="Sony"> Sony</label><br>
+                <label><input type="checkbox" class="brand-filter" value="Dell"> Dell</label>
+            </div>
+
+            <div class="filter-group">
+                <h4>Mức Giá</h4>
+                <label><input type="radio" name="price" class="price-filter" value="all" checked> Tất cả</label><br>
+                <label><input type="radio" name="price" class="price-filter" value="under-5"> Dưới 5 triệu</label><br>
+                <label><input type="radio" name="price" class="price-filter" value="5-15"> Từ 5 - 15 triệu</label><br>
+                <label><input type="radio" name="price" class="price-filter" value="over-15"> Trên 15 triệu</label>
+            </div>
+        </aside>
+
+        <!-- Product Grid -->
+        <div class="main-content">
+            <h2 style="margin-bottom: 20px; color: #1e3a8a;">Danh sách sản phẩm</h2>
+            <div id="product-list" class="product-grid">
+                <!-- Products will be generated here by jQuery -->
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Cart Modal -->
+    <div id="cart-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2>Giỏ hàng của bạn</h2>
+            <div class="cart-items">
+                <table id="cart-table">
+                    <thead>
+                        <tr>
+                            <th>Sản phẩm</th>
+                            <th>Giá</th>
+                            <th>SL</th>
+                            <th>Thành tiền</th>
+                            <th>Xóa</th>
+                        </tr>
+                    </thead>
+                    <tbody id="cart-body">
+                        <!-- Cart items will be generated here -->
+                    </tbody>
+                </table>
+            </div>
+            <div class="cart-footer">
+                <div class="cart-total">Tổng: <span id="total-price">0đ</span></div>
+                <button class="checkout-btn">Thanh toán</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        © 2026 - Website jQuery Demo
+    </footer>
+
+</body>
+
+</html>
